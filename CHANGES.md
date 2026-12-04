@@ -29,3 +29,18 @@ and fixed the problems below. The data structure logic itself is unchanged.
 | 08 Stationery | If the database insert failed (for example duplicate ID), the item was still added to the list | The database is updated first; the list changes only if that succeeds |
 | 08 Stationery | Duplicate IDs, empty names and negative price/quantity were accepted | All are validated |
 | 08 Stationery | `module-info.java` was not needed and can break the MySQL driver on the classpath | Removed |
+| 09 Airport | Message printed `Token 1to: Ali` (missing space); empty name or passport was accepted | Message fixed; empty values are not accepted |
+| 10 Simple Bank | The account type was never asked: the **holder's name was stored as the account type** | Account type (Savings/Current) is now asked |
+| 10 Simple Bank | There was **no way to exit**; negative deposit or withdrawal changed the balance the wrong way; duplicate account numbers allowed; missing "Not found" messages | Exit option added, amounts must be above zero, duplicates refused, messages added |
+| 11 Bank (BST) | Creating an account with an **existing ID still added its balance to the bank's total deposits** and printed "Account Created!" | The ID is checked first, so nothing changes for a duplicate |
+| 11 Bank (BST) | Negative deposit, withdrawal or transfer, and transfer to the same account, were accepted | All are refused |
+| 12 Library (BST) | A duplicate ID printed "ID exist" and then also "Added:"; `nextBoolean` crashed on input like `yes` | Added only when really added; true/false/yes/no accepted |
+| 12 Library (BST) | Searches printed nothing when no book matched; the range could be entered the wrong way round | "No books found" messages; Min ID cannot be greater than Max ID |
+| 13 Color Stack | Duplicate error message had a missing quote: `Error:red' is ...` | Fixed |
+| 14 Infix to Postfix | **Unbalanced brackets such as `A+B)` caused an infinite loop**; wrong input such as `A++B` gave a wrong result | The expression is validated first and a clear error is shown |
+| 14 Infix to Postfix | `A*B*C` was converted without applying the left-to-right rule (`A,B,C,*,*`) | Now `A,B,*,C,*` like the other operators |
+| 15 Movie (BST) | A duplicate rating printed "Rating already exists" and then also "Movie Added:" | Added only when really added |
+| 15 Movie (BST) | Empty tree printed nothing for display, highest and lowest | "No movies yet" message |
+| 16 Browser | Removed pages stayed in the arrays after going back or forward | They are cleared; empty URLs are not accepted |
+| 17 Student Manager | **Adding at an index when the array was full crashed** with `ArrayIndexOutOfBoundsException` | "Array Full" check added |
+| 17 Student Manager | Duplicate IDs, empty names and invalid ages were accepted; some messages were in Roman Urdu; typo `Invalid choice:s` | Validated; all messages in English; typo fixed |

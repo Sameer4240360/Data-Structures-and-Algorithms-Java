@@ -1,8 +1,8 @@
-# Data Structures in Java
+# Data Structures and Algorithms in Java
 
 Console projects built in Java for my **Data Structures** course (BS Artificial Intelligence, Arid University, Rawalpindi).
-Each project implements a data structure from scratch (arrays, linked lists, queues, undo/redo history, graphs)
-and uses it to solve a real-world style problem.
+Each project implements a data structure from scratch (arrays, linked lists, stacks, queues, binary search trees,
+graphs, undo/redo history) and uses it to solve a real-world style problem.
 
 **Author:** Sameer Ahmed · [LinkedIn](https://www.linkedin.com/in/sameer-ahmed-75111a359/)
 
@@ -18,6 +18,15 @@ and uses it to solve a real-world style problem.
 | 06 | [Transportation Network (Graph)](06-graph-adjacency-matrix) | Graph, adjacency matrix | Add/delete cities and routes, DFS, BFS |
 | 07 | [Social Network (Graph)](07-graph-adjacency-list) | Graph, adjacency list | Add/delete users and friendships, DFS, BFS |
 | 08 | [Stationery Inventory (Final Project)](08-stationery-inventory-mysql) | Linked list + MySQL (JDBC) | Items saved to a database and reloaded on start-up |
+| 09 | [Airport Counter Queue](09-airport-counter-queue) | Queue (linked list) | Token numbers, first come first served |
+| 10 | [Simple Bank Accounts](10-simple-bank-accounts-array) | Array | Create account, deposit, withdraw, balance |
+| 11 | [Bank Accounts (BST)](11-bank-accounts-bst) | Binary search tree | Transfers, transaction history, min/max balance |
+| 12 | [Library (BST)](12-library-bst) | Binary search tree | Search by author, ID range, in-order listing |
+| 13 | [Color Stack](13-color-stack) | Stack (linked list) | Push, pop, duplicate check |
+| 14 | [Infix to Postfix](14-infix-to-postfix) | Stack (linked list) | Operator precedence, brackets, input validation |
+| 15 | [Movie Rating System (BST)](15-movie-rating-bst) | Binary search tree | Ascending / descending order, highest and lowest rating |
+| 16 | [Browser Navigation](16-browser-navigation-stacks) | Two array stacks | Back and forward history |
+| 17 | [Student Manager](17-student-manager-array) | Array | Insert and delete at front, end or any index |
 
 ## Requirements
 
@@ -38,6 +47,6 @@ In Eclipse or IntelliJ you can also create a project and copy the `src` folder i
 
 ## Notes
 
-- The program names inside each class (`n`, `a`, `g`, `t`, `hd`, `nxt` ...) are short on purpose, as in the original coursework.
+- The names inside each class (`n`, `a`, `g`, `t`, `hd`, `nxt` ...) are short on purpose, as in the original coursework.
   Every class has a comment that explains what it does.
 - See [CHANGES.md](CHANGES.md) for the bugs I fixed and the improvements I made.
