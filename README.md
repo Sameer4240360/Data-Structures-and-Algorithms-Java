@@ -27,6 +27,11 @@ graphs, undo/redo history) and uses it to solve a real-world style problem.
 | 15 | [Movie Rating System (BST)](15-movie-rating-bst) | Binary search tree | Ascending / descending order, highest and lowest rating |
 | 16 | [Browser Navigation](16-browser-navigation-stacks) | Two array stacks | Back and forward history |
 | 17 | [Student Manager](17-student-manager-array) | Array | Insert and delete at front, end or any index |
+| 18 | [Customer Queue (Linked List)](18-customer-queue-linkedlist) | Singly linked list queue | Enqueue, dequeue and display the customer line |
+| 19 | [Railway Fare System (Graph)](19-railway-fare-graph) | Graph, adjacency matrix | Add stations and fares, look up fares between stations |
+| 20 | [Product Warehouse Stack](20-product-warehouse-stack) | Stack (array) | Push, pop and display products in a warehouse |
+| 21 | [Student Hash Table](21-student-hash-table) | Hash table with chaining | Add students and search by name using a name hash |
+| 22 | [Student CGPA (BST)](22-student-cgpa-bst) | Binary search tree | Store and search CGPAs, find minimum and maximum CGPA |
 
 ## Requirements
 

@@ -44,3 +44,5 @@ and fixed the problems below. The data structure logic itself is unchanged.
 | 16 Browser | Removed pages stayed in the arrays after going back or forward | They are cleared; empty URLs are not accepted |
 | 17 Student Manager | **Adding at an index when the array was full crashed** with `ArrayIndexOutOfBoundsException` | "Array Full" check added |
 | 17 Student Manager | Duplicate IDs, empty names and invalid ages were accepted; some messages were in Roman Urdu; typo `Invalid choice:s` | Validated; all messages in English; typo fixed |
+| 21 Student Hash Table | The search case in the menu switch was missing a `break` | Added |
+| 22 Student CGPA (BST) | `Main` and `Function` each created their own `Scanner` on `System.in`, so the menu scanner could swallow input meant for the BST operations (`NoSuchElementException`) | `Main` now reuses the `Scanner` held by `Function` |
